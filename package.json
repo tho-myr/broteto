@@ -13,7 +13,7 @@
     "vite": "^8.4.0"
   },
   "dependencies": {
-    "phaser": "^4.2.1",
+    "phaser": "^4.3.0",
     "uuid": "^14.0.3"
   }
 }
